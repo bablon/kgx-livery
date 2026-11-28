@@ -174,7 +174,7 @@ kgx_terminal_set_palette (KgxTerminal *self, KgxPalette *palette)
       ".terminal-window.custom {\n"
       "  --headerbar-fg-color: #%02x%02x%02x;\n"
       "  --headerbar-bg-color: #%02x%02x%02x;\n"
-      "  --headerbar-backdrop-color: oklch(from #%02x%02x%02x calc(l * 0.9) calc(c * 0.85) h);\n"
+      "  --headerbar-backdrop-color: oklch(from #%02x%02x%02x l c h);\n"
       "}",
       (guint)(headerfg.red * 255.0),
       (guint)(headerfg.green * 255.0),
